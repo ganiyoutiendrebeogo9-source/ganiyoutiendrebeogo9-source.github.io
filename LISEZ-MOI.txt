@@ -1,0 +1,13 @@
+LOVE TEST - version installable (PWA)
+
+Contenu : index.html, manifest.webmanifest, sw.js, dossier icons/
+
+IMPORTANT : une appli installable doit etre servie en HTTPS.
+Ouvrir index.html directement depuis le telephone ne propose pas l'installation.
+
+1) Hebergez le dossier (gratuit) : Netlify Drop (app.netlify.com/drop), GitHub Pages
+   ou Cloudflare Pages. Glissez-deposez tout le contenu du dossier.
+2) Ouvrez le lien obtenu avec Chrome sur Android.
+3) Menu (trois points) > Installer l'application / Ajouter a l'ecran d'accueil.
+
+Pour obtenir un fichier .apk, utilisez pwabuilder.com avec le lien HTTPS.
