@@ -1,0 +1,1 @@
+v0.2 : refonte du menu latéral, regroupement des modules, palette bleu marine/doré/blanc, maintien des principales fonctions de gestion.

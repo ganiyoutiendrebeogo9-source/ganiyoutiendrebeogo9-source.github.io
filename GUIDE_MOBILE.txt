@@ -1,0 +1,19 @@
+NEXA GESTION MOBILE — PWA
+Cette version est préparée pour être publiée sur un hébergement HTTPS.
+Elle peut ensuite être ajoutée à l'écran d'accueil sur iPhone et Android.
+
+iPhone :
+1. Ouvrir l'adresse HTTPS du logiciel dans Safari.
+2. Appuyer sur Partager.
+3. Choisir « Sur l'écran d'accueil », puis Ajouter.
+
+Android :
+1. Ouvrir l'adresse HTTPS dans Chrome.
+2. Ouvrir le menu ⋮.
+3. Choisir « Installer l'application » ou « Ajouter à l'écran d'accueil ».
+
+IMPORTANT :
+- Ce ZIP n'est pas encore un site publié. Il faut un hébergement HTTPS.
+- Le service worker ne met en cache que quelques ressources d'interface ; les ventes, stocks et données exigent une connexion Internet et le serveur.
+- La version actuelle reste un prototype. Avant une mise en production, prévoir une base PostgreSQL persistante, une clé secrète forte, protection CSRF, rôles utilisateurs, HTTPS, sauvegardes automatiques, tests et audit de sécurité.
+- Ne pas utiliser les identifiants de démonstration en production.
